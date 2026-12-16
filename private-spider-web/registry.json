@@ -76,8 +76,29 @@
       "visibility": "private",
       "role": "placeholder_pending_classification",
       "evidence": "README states purpose, application code, deployment URL, and relationship to canonical website are not verified."
+    },
+    {
+      "id": "private-git-backup-one",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+      "visibility": "private",
+      "role": "hub_readme_artwork_gallery",
+      "evidence": "README documents a six-hub gallery of official README artwork previews; it explicitly says these are visual assets, not proof of runtime integration."
+    },
+    {
+      "id": "private-git-backup-three",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "visibility": "private",
+      "role": "hub_portfolio_navigation_gallery",
+      "evidence": "README documents six operational hubs and a six-hub README image gallery; it explicitly classifies links as portfolio navigation only, not runtime integration."
+    },
+    {
+      "id": "private-git-backup-four",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+      "visibility": "private",
+      "role": "hub_readme_artwork_gallery",
+      "evidence": "README documents a six-hub gallery of official README artwork previews; it explicitly says these are visual assets, not proof of runtime integration."
     }
   ],
   "edges": [],
-  "status": "nine_repositories_catalogued_in_private_layer_pending_owner_review"
+  "status": "twelve_repositories_catalogued_in_private_layer_pending_owner_review"
 }
