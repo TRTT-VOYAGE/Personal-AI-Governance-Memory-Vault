@@ -34,8 +34,29 @@
       "visibility": "private",
       "role": "sovereign_memory_vault",
       "evidence": "README identifies this repository as a private continuity and memory vault."
+    },
+    {
+      "id": "private-code-center",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+      "visibility": "private",
+      "role": "code_generation_and_headless_pipeline",
+      "evidence": "README describes this repository as a place to generate project code and support a headless pipeline."
+    },
+    {
+      "id": "private-ideas-godown",
+      "repository": "TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "visibility": "private",
+      "role": "ideas_and_research_warehouse",
+      "evidence": "README identifies the repository as DR-DK Ideas Godown and includes its research/ideas workspace."
+    },
+    {
+      "id": "private-git-backup-two",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "visibility": "private",
+      "role": "git_backup",
+      "evidence": "README identifies this repository as a TRTT Voyage Git backup repository."
     }
   ],
   "edges": [],
-  "status": "catalogued_in_private_layer_pending_owner_review"
+  "status": "six_repositories_catalogued_in_private_layer_pending_owner_review"
 }
