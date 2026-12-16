@@ -97,8 +97,29 @@
       "visibility": "private",
       "role": "hub_readme_artwork_gallery",
       "evidence": "README documents a six-hub gallery of official README artwork previews; it explicitly says these are visual assets, not proof of runtime integration."
+    },
+    {
+      "id": "private-agent-registry",
+      "repository": "TRTT-VOYAGE/DR-DK-AGENT-REGISTRY",
+      "visibility": "private",
+      "role": "agent_registry_documentation_gallery",
+      "evidence": "README currently contains the six-hub README artwork gallery; it does not document agent schemas or runtime orchestration in the inspected content."
+    },
+    {
+      "id": "private-dr-dk-ideas-godown",
+      "repository": "TRTT-VOYAGE/DR-DK-IDEAS-GODOWN",
+      "visibility": "private",
+      "role": "ideas_repository_unclassified",
+      "evidence": "README begins with a Source-Verified-News-Summary-Feed idea and includes the six-hub artwork gallery; broader repository purpose is not established by this README excerpt."
+    },
+    {
+      "id": "private-registry-host",
+      "repository": "TRTT-VOYAGE/Personal-AI-Governance-Memory-Vault",
+      "visibility": "private",
+      "role": "private_spider_web_registry_host",
+      "evidence": "This repository contains private-spider-web/registry.json and hosts the private registry itself."
     }
   ],
   "edges": [],
-  "status": "twelve_repositories_catalogued_in_private_layer_pending_owner_review"
+  "status": "fifteen_private_repositories_catalogued_in_private_layer_pending_owner_review"
 }
