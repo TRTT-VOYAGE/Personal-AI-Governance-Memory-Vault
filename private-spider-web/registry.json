@@ -55,8 +55,29 @@
       "visibility": "private",
       "role": "git_backup",
       "evidence": "README identifies this repository as a TRTT Voyage Git backup repository."
+    },
+    {
+      "id": "private-git-backup-five",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE",
+      "visibility": "private",
+      "role": "unclassified_empty_repository",
+      "evidence": "GitHub contents API reports the repository is empty; purpose and role are not verified."
+    },
+    {
+      "id": "private-volt-os",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+      "visibility": "private",
+      "role": "not_yet_classified",
+      "evidence": "README read-back completed, but the inspected excerpt does not establish a specific technical role; no integration is asserted."
+    },
+    {
+      "id": "private-blogger-backup",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "visibility": "private",
+      "role": "placeholder_pending_classification",
+      "evidence": "README states purpose, application code, deployment URL, and relationship to canonical website are not verified."
     }
   ],
   "edges": [],
-  "status": "six_repositories_catalogued_in_private_layer_pending_owner_review"
+  "status": "nine_repositories_catalogued_in_private_layer_pending_owner_review"
 }
