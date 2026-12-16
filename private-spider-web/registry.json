@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0.0",
+  "registry": "TRTT VOYAGE Private Spider Web",
+  "scope": "private",
+  "visibility_policy": {
+    "public_registry": "exclude_all_records_in_this_file",
+    "public_site": "do_not_publish_private_repository_names_or_metadata",
+    "access": "private_repository_permissions_only"
+  },
+  "evidence": {
+    "repository_visibility": "verified_private",
+    "inventory_method": "GitHub repository metadata and README read-back",
+    "technical_dependencies": "not_asserted",
+    "runtime_integrations": "not_asserted"
+  },
+  "nodes": [
+    {
+      "id": "private-backup-all",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "visibility": "private",
+      "role": "backup_and_recovery",
+      "evidence": "README identifies this repository as a private recovery copy."
+    },
+    {
+      "id": "private-code-backup",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "visibility": "private",
+      "role": "code_backup_and_curated_knowledge",
+      "evidence": "README identifies this repository as a code backup and curated knowledge store."
+    },
+    {
+      "id": "private-diamond-king-vault",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING-PRIVATE-VAULT",
+      "visibility": "private",
+      "role": "sovereign_memory_vault",
+      "evidence": "README identifies this repository as a private continuity and memory vault."
+    }
+  ],
+  "edges": [],
+  "status": "catalogued_in_private_layer_pending_owner_review"
+}
