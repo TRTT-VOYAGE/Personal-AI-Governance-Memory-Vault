@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0.0",
+  "registry": "TRTT VOYAGE Private Spider Web",
+  "scope": "private",
+  "visibility_policy": {
+    "public_registry": "exclude_all_records_in_this_file",
+    "public_site": "do_not_publish_private_repository_names_or_metadata",
+    "access": "private_repository_permissions_only"
+  },
+  "evidence": {
+    "repository_visibility": "verified_private",
+    "inventory_method": "GitHub repository metadata and README read-back",
+    "technical_dependencies": "not_asserted",
+    "runtime_integrations": "not_asserted"
+  },
+  "nodes": [
+    {
+      "id": "private-backup-all",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-ALL-BACK-UP",
+      "visibility": "private",
+      "role": "backup_and_recovery",
+      "evidence": "README identifies this repository as a private recovery copy."
+    },
+    {
+      "id": "private-code-backup",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-BACK-UP",
+      "visibility": "private",
+      "role": "code_backup_and_curated_knowledge",
+      "evidence": "README identifies this repository as a code backup and curated knowledge store."
+    },
+    {
+      "id": "private-diamond-king-vault",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND-KING-PRIVATE-VAULT",
+      "visibility": "private",
+      "role": "sovereign_memory_vault",
+      "evidence": "README identifies this repository as a private continuity and memory vault."
+    },
+    {
+      "id": "private-code-center",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-CODE-CENTER",
+      "visibility": "private",
+      "role": "code_generation_and_headless_pipeline",
+      "evidence": "README describes this repository as a place to generate project code and support a headless pipeline."
+    },
+    {
+      "id": "private-ideas-godown",
+      "repository": "TRTT-VOYAGE/DK-IDEAS-GODOWN",
+      "visibility": "private",
+      "role": "ideas_and_research_warehouse",
+      "evidence": "README identifies the repository as DR-DK Ideas Godown and includes its research/ideas workspace."
+    },
+    {
+      "id": "private-git-backup-two",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-TWO",
+      "visibility": "private",
+      "role": "git_backup",
+      "evidence": "README identifies this repository as a TRTT Voyage Git backup repository."
+    },
+    {
+      "id": "private-git-backup-five",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FIVE",
+      "visibility": "private",
+      "role": "unclassified_empty_repository",
+      "evidence": "GitHub contents API reports the repository is empty; purpose and role are not verified."
+    },
+    {
+      "id": "private-volt-os",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-VOLT-OS",
+      "visibility": "private",
+      "role": "not_yet_classified",
+      "evidence": "README read-back completed, but the inspected excerpt does not establish a specific technical role; no integration is asserted."
+    },
+    {
+      "id": "private-blogger-backup",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-BLOGGER-BACK-UP",
+      "visibility": "private",
+      "role": "placeholder_pending_classification",
+      "evidence": "README states purpose, application code, deployment URL, and relationship to canonical website are not verified."
+    },
+    {
+      "id": "private-git-backup-one",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-ONE",
+      "visibility": "private",
+      "role": "hub_readme_artwork_gallery",
+      "evidence": "README documents a six-hub gallery of official README artwork previews; it explicitly says these are visual assets, not proof of runtime integration."
+    },
+    {
+      "id": "private-git-backup-three",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-THREE",
+      "visibility": "private",
+      "role": "hub_portfolio_navigation_gallery",
+      "evidence": "README documents six operational hubs and a six-hub README image gallery; it explicitly classifies links as portfolio navigation only, not runtime integration."
+    },
+    {
+      "id": "private-git-backup-four",
+      "repository": "TRTT-VOYAGE/TRTT-VOYAGE-GIT-ALL-BACK-UP-FOUR",
+      "visibility": "private",
+      "role": "hub_readme_artwork_gallery",
+      "evidence": "README documents a six-hub gallery of official README artwork previews; it explicitly says these are visual assets, not proof of runtime integration."
+    },
+    {
+      "id": "private-agent-registry",
+      "repository": "TRTT-VOYAGE/DR-DK-AGENT-REGISTRY",
+      "visibility": "private",
+      "role": "agent_registry_documentation_gallery",
+      "evidence": "README currently contains the six-hub README artwork gallery; it does not document agent schemas or runtime orchestration in the inspected content."
+    },
+    {
+      "id": "private-dr-dk-ideas-godown",
+      "repository": "TRTT-VOYAGE/DR-DK-IDEAS-GODOWN",
+      "visibility": "private",
+      "role": "ideas_repository_unclassified",
+      "evidence": "README begins with a Source-Verified-News-Summary-Feed idea and includes the six-hub artwork gallery; broader repository purpose is not established by this README excerpt."
+    },
+    {
+      "id": "private-registry-host",
+      "repository": "TRTT-VOYAGE/Personal-AI-Governance-Memory-Vault",
+      "visibility": "private",
+      "role": "private_spider_web_registry_host",
+      "evidence": "This repository contains private-spider-web/registry.json and hosts the private registry itself."
+    }
+  ],
+  "edges": [],
+  "status": "fifteen_private_repositories_catalogued_in_private_layer_pending_owner_review"
+}
