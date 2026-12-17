@@ -24,3 +24,10 @@ These six official hub artwork previews link directly to the corresponding hub's
 </div>
 
 > **HUMAN LEADS. AI ASSISTS. GITHUB PROVES.**
+
+
+## Memory Governance Architecture
+
+![Personal AI Governance Memory Vault architecture](assets/diagrams/memory-vault.svg)
+
+This conceptual map describes the intended record lifecycle: capture, protection, provenance verification and human approval. It is not a security certification and does not prove that encryption or runtime controls are implemented or independently tested.
