@@ -1,6 +1,10 @@
-Software Product # Personal-AI-Governance-Memory-Vault
-Core Problem It Solves: People lose track of decisions and trust unverified AI answers.
-How It Enforces Truth & Security: Enforces "Evidence Before Claims", stores encrypted local-first Markdown/JSON records, and requires human approval before executing actions.
+# Personal AI Governance Memory Vault
+
+**Core problem:** People lose track of decisions and trust unverified AI answers.
+
+**Design intent:** Apply “Evidence Before Claims”, support encrypted local-first Markdown/JSON records, and require human approval before actions.
+
+**Implementation status:** These are intended controls. This README alone does not establish that encryption or approval enforcement is implemented or independently tested.
 
 ---
 
